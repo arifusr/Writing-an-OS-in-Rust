@@ -1,0 +1,1 @@
+cargo new blog_os --bin --edition 2024 # --bin to create binary executable, -- edition 2024 mean rust 2024
